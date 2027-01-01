@@ -1,25 +1,139 @@
 
-<div id="message">
-  <p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday, Bebu! 💗</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ffd6e5, #fff0e6, #fce1f1);
+  color: #704052;
+}
+
+.card {
+  width: 100%;
+  max-width: 430px;
+  padding: 35px 25px;
+  text-align: center;
+  background: rgba(255,255,255,0.9);
+  border-radius: 28px;
+  box-shadow: 0 12px 35px rgba(180,100,130,0.2);
+}
+
+.cake {
+  font-size: 85px;
+  margin-bottom: 10px;
+}
+
+h1 {
+  color: #d85e89;
+  font-size: 32px;
+  margin: 10px 0;
+}
+
+h2 {
+  color: #c45d83;
+  font-size: 23px;
+}
+
+.subtitle {
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+button {
+  border: none;
+  border-radius: 30px;
+  padding: 15px 25px;
+  background: #df7098;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+button:active {
+  transform: scale(0.96);
+}
+
+#message {
+  display: none;
+  margin-top: 25px;
+  padding: 20px;
+  background: #fff0f5;
+  border-radius: 20px;
+  line-height: 1.8;
+  font-size: 15px;
+  text-align: left;
+}
+
+.decor {
+  font-size: 25px;
+  margin-top: 20px;
+  text-align: center;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+  <div class="cake">🎂</div>
+
+  <h1>Happy Birthday!</h1>
+  <h2>My Bebu 💗</h2>
+
+  <p class="subtitle">
+    Today is your special day! 🎉
+    I hope your day is filled with happiness,
+    love, and beautiful memories.
+  </p>
+
+  <button onclick="
+    document.getElementById('message').style.display='block';
+    this.style.display='none';
+  ">
+    Open your message 💌
+  </button>
+
+  <div id="message">
     Happy birthday, Bebu! 🎉😗
 
-    Sana maging masaya ka today and enjoy your
-    special day.
+    <br><br>
+    Sana maging masaya ka today and enjoy your special day.
 
-    Thank you for coming into my life and for
-    being my girlfriend. I’m really grateful to
-    have you, and I hope na mas tumagal pa tayo
-    together.
+    <br><br>
+    Thank you for coming into my life and for being my girlfriend. I’m really grateful to have you, and I hope na mas tumagal pa tayo together.
 
-    Sorry rin kung hindi pa natutuloy yung
-    pagkikita natin dahil busy rin ako sa work
-    and school. I hope we can make up for that soon.
+    <br><br>
+    Sorry rin kung hindi pa natutuloy yung pagkikita natin dahil busy rin ako sa work and school. I hope we can make up for that soon.
 
-    Good luck sa work application mo this month!
-    I know you can do it.
+    <br><br>
+    Good luck sa work application mo this month! I know you can do it.
 
-    Always take care, and God bless you always.
-    I love you! 💕
-  </p>
-  <div class="heart">💕 💗 💕</div>
+    <br><br>
+    Always take care, and God bless you always. I love you! 💕
+
+    <div class="decor">💕 🎀 💗 🎀 💕</div>
+  </div>
+
+  <div class="decor">♡ ♡ ♡</div>
+
 </div>
+
+</body>
+</html>
